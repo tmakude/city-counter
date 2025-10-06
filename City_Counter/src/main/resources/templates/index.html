@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="ISO-8859-1">
+<title>Insert title here</title>
+</head>
+<body>
+
+ <h2>Count Cities by First Letter</h2>
+  <input type="text" id="letter" maxlength="1" placeholder="Enter a letter">
+  <button onclick="getCount()">Check</button>
+  <p id="result"></p>
+
+  <script>
+    async function getCount() {
+      const letter = document.getElementById('letter').value;
+      const res = await fetch(`/api/cities/count?letter=${letter}`);
+      const data = await res.json();
+      document.getElementById('result').innerText = `Number of cities: ${data.count}`;
+    }
+  </script>
+
+</body>
+</html>
