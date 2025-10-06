@@ -18,4 +18,5 @@ This project allows a user to enter a letter and displays how many cities from t
 
 ### Steps
 1. Clone the repository:
+2. git clone https://github.com/tmakude/city-counter.git
    
