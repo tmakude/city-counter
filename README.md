@@ -1,4 +1,3 @@
-# city-counter
 
 # City Count by Letter - Java + HTML Project
 
